@@ -2,7 +2,7 @@ import pathKey from 'env-path-key';
 import fs from 'fs';
 import path from 'path';
 import prepend from 'path-string-prepend';
-import startsWithFn from './lib/startsWithFn.ts';
+import startsWithFn from './lib/starts-with-fn.ts';
 
 const isWindows = process.platform === 'win32' || /^(msys|cygwin)$/.test(process.env.OSTYPE ?? '');
 const NODE = isWindows ? 'node.exe' : 'node';
